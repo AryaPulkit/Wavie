@@ -122,6 +122,16 @@ Plain AdamW + AMP, no scheduler / EMA — useful as a reference and for ablation
 
 Edit the constants at the top of the trainer to change them. Checkpoints are written to `./weights/`; see [weights/README.md](weights/README.md) for the naming convention.
 
+## Pretrained weights
+
+The FaceForensics++-trained checkpoints are available on Google Drive:
+
+**➡️ [Download WAVIE weights (Google Drive)](GDRIVE_LINK_HERE)**
+
+<!-- TODO: replace GDRIVE_LINK_HERE above with the shared Google Drive link -->
+
+Each checkpoint is about 958 MB. Put the downloaded `.pth` files in `./weights/`; the expected filenames are listed in [weights/README.md](weights/README.md).
+
 ## Evaluation
 
 ### In-distribution (same dataset as training)

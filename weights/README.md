@@ -1,6 +1,6 @@
 # `weights/` — model checkpoints go here
 
-This folder is empty in the repo. Training writes here; testing reads from here.
+This folder is empty in the repo. Training writes here; testing reads from here. Pretrained checkpoints can be downloaded from Google Drive (link in the main [README](../README.md#pretrained-weights)) and placed here.
 
 ## Naming convention
 
@@ -18,7 +18,7 @@ This folder is empty in the repo. Training writes here; testing reads from here.
 | `epoch_<n>_<N_PROJ>_<PROJ_DIM>.pth` | Per-epoch checkpoint |
 | `best_model_<PROJ_DIM>_<N_PROJ>.pth` | Best validation-accuracy checkpoint |
 
-Defaults: `PROJ_DIM = 1024`, `N_PROJ = 1`. A 10-epoch run produces ~2 GB of checkpoints; 20 epochs ~4 GB.
+Defaults: `PROJ_DIM = 1024`, `N_PROJ = 1`. Each checkpoint is ~958 MB, so a 10-epoch run produces ~10 GB of checkpoints and 20 epochs ~20 GB.
 
 ## Who reads what
 
@@ -29,4 +29,4 @@ If your filenames differ, edit the `CHECKPOINTS` list at the top of `unified_cro
 
 ## Why this folder is gitignored
 
-Checkpoints are large (~200 MB each) and best distributed via release artifacts or a private storage bucket rather than committed to git history.
+Checkpoints are large (~958 MB each), so they are distributed through Google Drive rather than committed to git history.
