@@ -2,6 +2,8 @@
 
 WAVIE detects synthetic face imagery by fusing CLIP ViT-L/14 features with 2D Discrete Wavelet Transform (DWT) sub-bands. The model is trained with a hybrid objective — Binary Cross-Entropy on the classification logit plus a Supervised Contrastive (SupCon) term on the projected embeddings — so the learned representation is both discriminative and well-clustered. Training is run on FaceForensics++; cross-dataset evaluation covers WildDeepfake, DeepFakeDetection, and FaceShifter.
 
+**Paper:** [Lightweight Generalized DeepFake Face Detection with WAVIE](https://ieeexplore.ieee.org/document/11788134) — IEEE SMC 2026. See [Citation](#citation).
+
 ## Repository layout
 
 ```
@@ -163,7 +165,22 @@ Full per-epoch numbers are in [cross_dataset_results/](cross_dataset_results/). 
 
 ## Citation
 
-TODO — add citation once the paper is public.
+This code accompanies the paper **"Lightweight Generalized DeepFake Face Detection with WAVIE: Wavelet Augmented Vision Intermediate Embeddings"**, published at the 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Bellevue, WA, USA ([IEEE Xplore](https://ieeexplore.ieee.org/document/11788134), DOI [10.1109/SMC63593.2026.11788134](https://doi.org/10.1109/SMC63593.2026.11788134)).
+
+If you use this code, please cite:
+
+```bibtex
+@inproceedings{pulkit2026wavie,
+  author    = {Pulkit, Arya and Ruhela, Aditya and Kapoor, Akarshan and Bhavsar, Arnav},
+  title     = {Lightweight Generalized DeepFake Face Detection with {WAVIE}: Wavelet Augmented Vision Intermediate Embeddings},
+  booktitle = {2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)},
+  pages     = {2842--2847},
+  year      = {2026},
+  address   = {Bellevue, WA, USA},
+  publisher = {IEEE},
+  doi       = {10.1109/SMC63593.2026.11788134}
+}
+```
 
 ## License
 
