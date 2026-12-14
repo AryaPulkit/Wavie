@@ -1,0 +1,37 @@
+# Data and weights — copy in locally; do not commit
+data/*
+!data/.gitkeep
+!data/README.md
+weights/*
+!weights/.gitkeep
+!weights/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

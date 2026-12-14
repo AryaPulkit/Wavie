@@ -1,0 +1,28 @@
+Cross-Dataset Evaluation: WildDeepfake
+============================================================
+
+Checkpoint : epoch_1_1_1024_FF_full.pth  (Epoch 1)
+  Loss     : 0.4897
+  Accuracy : 0.7654 (76.54%)
+  AUC      : 0.8257
+
+Checkpoint : epoch_2_1_1024_FF_full.pth  (Epoch 2)
+  Loss     : 0.5318
+  Accuracy : 0.7535 (75.35%)
+  AUC      : 0.8359
+
+Checkpoint : epoch_3_1_1024_FF_full.pth  (Epoch 3)
+  Loss     : 0.5837
+  Accuracy : 0.7344 (73.44%)
+  AUC      : 0.7869
+
+Checkpoint : epoch_4_1_1024_FF_full.pth  (Epoch 4)
+  Loss     : 0.6405
+  Accuracy : 0.7300 (73.00%)
+  AUC      : 0.8133
+
+Checkpoint : epoch_5_1_1024_FF_full.pth  (Epoch 5)
+  Loss     : 0.6867
+  Accuracy : 0.7263 (72.63%)
+  AUC      : 0.8003
+

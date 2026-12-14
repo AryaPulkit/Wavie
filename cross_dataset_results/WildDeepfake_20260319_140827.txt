@@ -1,0 +1,102 @@
+Cross-Dataset Evaluation: WildDeepfake
+============================================================
+
+Checkpoint : best_1024_1_FF_full.pth  (Best)
+  Loss     : 0.7123
+  Accuracy : 0.3541 (35.41%)
+  AUC      : 0.5334
+
+Checkpoint : epoch_1_1_1024_FF_full.pth  (Epoch 1)
+  Loss     : 0.4995
+  Accuracy : 0.7520 (75.20%)
+  AUC      : 0.8164
+
+Checkpoint : epoch_2_1_1024_FF_full.pth  (Epoch 2)
+  Loss     : 0.5688
+  Accuracy : 0.7262 (72.62%)
+  AUC      : 0.8313
+
+Checkpoint : epoch_3_1_1024_FF_full.pth  (Epoch 3)
+  Loss     : 0.6615
+  Accuracy : 0.7265 (72.65%)
+  AUC      : 0.7944
+
+Checkpoint : epoch_4_1_1024_FF_full.pth  (Epoch 4)
+  Loss     : 0.6051
+  Accuracy : 0.7334 (73.34%)
+  AUC      : 0.8250
+
+Checkpoint : epoch_5_1_1024_FF_full.pth  (Epoch 5)
+  Loss     : 0.5975
+  Accuracy : 0.7411 (74.11%)
+  AUC      : 0.8191
+
+Checkpoint : epoch_6_1_1024_FF_full.pth  (Epoch 6)
+  Loss     : 0.5917
+  Accuracy : 0.7332 (73.32%)
+  AUC      : 0.7937
+
+Checkpoint : epoch_7_1_1024_FF_full.pth  (Epoch 7)
+  Loss     : 0.6330
+  Accuracy : 0.7396 (73.96%)
+  AUC      : 0.8194
+
+Checkpoint : epoch_8_1_1024_FF_full.pth  (Epoch 8)
+  Loss     : 0.7186
+  Accuracy : 0.7301 (73.01%)
+  AUC      : 0.7889
+
+Checkpoint : epoch_9_1_1024_FF_full.pth  (Epoch 9)
+  Loss     : 0.7192
+  Accuracy : 0.7366 (73.66%)
+  AUC      : 0.7633
+
+Checkpoint : epoch_10_1_1024_FF_full.pth  (Epoch 10)
+  Loss     : 0.6996
+  Accuracy : 0.7333 (73.33%)
+  AUC      : 0.7790
+
+Checkpoint : epoch_11_1_1024_FF_full.pth  (Epoch 11)
+  Loss     : 0.7435
+  Accuracy : 0.7325 (73.25%)
+  AUC      : 0.7737
+
+Checkpoint : epoch_12_1_1024_FF_full.pth  (Epoch 12)
+  Loss     : 0.7269
+  Accuracy : 0.7340 (73.40%)
+  AUC      : 0.7353
+
+Checkpoint : epoch_13_1_1024_FF_full.pth  (Epoch 13)
+  Loss     : 0.8028
+  Accuracy : 0.7225 (72.25%)
+  AUC      : 0.7406
+
+Checkpoint : epoch_14_1_1024_FF_full.pth  (Epoch 14)
+  Loss     : 0.7802
+  Accuracy : 0.7216 (72.16%)
+  AUC      : 0.7718
+
+Checkpoint : epoch_15_1_1024_FF_full.pth  (Epoch 15)
+  Loss     : 0.7935
+  Accuracy : 0.7202 (72.02%)
+  AUC      : 0.7857
+
+Checkpoint : epoch_16_1_1024_FF_full.pth  (Epoch 16)
+  Loss     : 0.7987
+  Accuracy : 0.7235 (72.35%)
+  AUC      : 0.7375
+
+Checkpoint : epoch_17_1_1024_FF_full.pth  (Epoch 17)
+  Loss     : 0.8168
+  Accuracy : 0.7212 (72.12%)
+  AUC      : 0.7366
+
+Checkpoint : epoch_18_1_1024_FF_full.pth  (Epoch 18)
+  Loss     : 0.7992
+  Accuracy : 0.7236 (72.36%)
+  AUC      : 0.7597
+
+Checkpoint : epoch_19_1_1024_FF_full.pth  (Epoch 19)
+  Loss     : 0.8065
+  Accuracy : 0.7232 (72.32%)
+  AUC      : 0.7451

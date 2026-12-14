@@ -1,0 +1,57 @@
+Unified Cross-Dataset Evaluation
+Run: 20260320_214215
+
+============================================================
+Dataset: DeepFakeDetection
+============================================================
+
+Checkpoint : best_1024_1_FF_full.pth  (Best)
+  Loss     : 0.7198
+  Accuracy : 0.1095 (10.95%)
+  AUC      : 0.5068
+
+Checkpoint : epoch_1_1_1024_FF_full.pth  (Epoch 1)
+  Loss     : 0.5603
+  Accuracy : 0.7247 (72.47%)
+  AUC      : 0.6340
+
+Checkpoint : epoch_2_1_1024_FF_full.pth  (Epoch 2)
+  Loss     : 0.5871
+  Accuracy : 0.7173 (71.73%)
+  AUC      : 0.6271
+
+Checkpoint : epoch_3_1_1024_FF_full.pth  (Epoch 3)
+  Loss     : 0.4692
+  Accuracy : 0.7947 (79.47%)
+  AUC      : 0.6251
+
+Checkpoint : epoch_4_1_1024_FF_full.pth  (Epoch 4)
+  Loss     : 0.6965
+  Accuracy : 0.6998 (69.98%)
+  AUC      : 0.6125
+
+Checkpoint : epoch_5_1_1024_FF_full.pth  (Epoch 5)
+  Loss     : 0.7830
+  Accuracy : 0.6719 (67.19%)
+  AUC      : 0.6212
+
+Checkpoint : epoch_6_1_1024_FF_full.pth  (Epoch 6)
+  Loss     : 0.9337
+  Accuracy : 0.5981 (59.81%)
+  AUC      : 0.6169
+
+Checkpoint : epoch_7_1_1024_FF_full.pth  (Epoch 7)
+  Loss     : 0.8646
+  Accuracy : 0.6560 (65.60%)
+  AUC      : 0.6042
+
+Checkpoint : epoch_8_1_1024_FF_full.pth  (Epoch 8)
+  Loss     : 0.8460
+  Accuracy : 0.6515 (65.15%)
+  AUC      : 0.5973
+
+Checkpoint : epoch_9_1_1024_FF_full.pth  (Epoch 9)
+  Loss     : 0.8424
+  Accuracy : 0.6563 (65.63%)
+  AUC      : 0.6054
+

@@ -1,0 +1,135 @@
+Unified Cross-Dataset Evaluation
+Run: 20260320_102723
+
+============================================================
+Dataset: DeepFakeDetection
+============================================================
+
+Checkpoint : best_1024_1_FF_full.pth  (Best)
+  ERROR    : Caught UnidentifiedImageError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "./wavie_master/dataset.py", line 79, in __getitem__
+    image = Image.open(image_path).convert("RGB")
+  File "<conda-env>/lib/python3.10/site-packages/PIL/Image.py", line 3560, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file './data/DeepFakeDetection/frames/fake_test/03_18__walking_and_outside_surprised__22UBC0BS/00012.png'
+
+
+Checkpoint : epoch_1_1_1024_FF_full.pth  (Epoch 1)
+  ERROR    : Caught UnidentifiedImageError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "./wavie_master/dataset.py", line 79, in __getitem__
+    image = Image.open(image_path).convert("RGB")
+  File "<conda-env>/lib/python3.10/site-packages/PIL/Image.py", line 3560, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file './data/DeepFakeDetection/frames/fake_test/03_18__walking_and_outside_surprised__22UBC0BS/00012.png'
+
+
+Checkpoint : epoch_2_1_1024_FF_full.pth  (Epoch 2)
+  ERROR    : Caught UnidentifiedImageError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "./wavie_master/dataset.py", line 79, in __getitem__
+    image = Image.open(image_path).convert("RGB")
+  File "<conda-env>/lib/python3.10/site-packages/PIL/Image.py", line 3560, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file './data/DeepFakeDetection/frames/fake_test/03_18__walking_and_outside_surprised__22UBC0BS/00012.png'
+
+
+Checkpoint : epoch_3_1_1024_FF_full.pth  (Epoch 3)
+  ERROR    : Caught UnidentifiedImageError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "./wavie_master/dataset.py", line 79, in __getitem__
+    image = Image.open(image_path).convert("RGB")
+  File "<conda-env>/lib/python3.10/site-packages/PIL/Image.py", line 3560, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file './data/DeepFakeDetection/frames/fake_test/03_18__walking_and_outside_surprised__22UBC0BS/00012.png'
+
+
+Checkpoint : epoch_4_1_1024_FF_full.pth  (Epoch 4)
+  ERROR    : Caught UnidentifiedImageError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "./wavie_master/dataset.py", line 79, in __getitem__
+    image = Image.open(image_path).convert("RGB")
+  File "<conda-env>/lib/python3.10/site-packages/PIL/Image.py", line 3560, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file './data/DeepFakeDetection/frames/fake_test/03_18__walking_and_outside_surprised__22UBC0BS/00012.png'
+
+
+Checkpoint : epoch_5_1_1024_FF_full.pth  (Epoch 5)
+  ERROR    : Caught UnidentifiedImageError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "./wavie_master/dataset.py", line 79, in __getitem__
+    image = Image.open(image_path).convert("RGB")
+  File "<conda-env>/lib/python3.10/site-packages/PIL/Image.py", line 3560, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file './data/DeepFakeDetection/frames/fake_test/03_18__walking_and_outside_surprised__22UBC0BS/00012.png'
+
+
+Checkpoint : epoch_6_1_1024_FF_full.pth  (Epoch 6)
+  ERROR    : Caught UnidentifiedImageError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "./wavie_master/dataset.py", line 79, in __getitem__
+    image = Image.open(image_path).convert("RGB")
+  File "<conda-env>/lib/python3.10/site-packages/PIL/Image.py", line 3560, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file './data/DeepFakeDetection/frames/fake_test/03_18__walking_and_outside_surprised__22UBC0BS/00012.png'
+
+
+Checkpoint : epoch_7_1_1024_FF_full.pth  (Epoch 7)
+  ERROR    : Caught UnidentifiedImageError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "<conda-env>/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "./wavie_master/dataset.py", line 79, in __getitem__
+    image = Image.open(image_path).convert("RGB")
+  File "<conda-env>/lib/python3.10/site-packages/PIL/Image.py", line 3560, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file './data/DeepFakeDetection/frames/fake_test/03_18__walking_and_outside_surprised__22UBC0BS/00012.png'
+
+
