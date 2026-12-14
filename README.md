@@ -126,9 +126,7 @@ Edit the constants at the top of the trainer to change them. Checkpoints are wri
 
 The FaceForensics++-trained checkpoints are available on Google Drive:
 
-**➡️ [Download WAVIE weights (Google Drive)](GDRIVE_LINK_HERE)**
-
-<!-- TODO: replace GDRIVE_LINK_HERE above with the shared Google Drive link -->
+**➡️ [Download WAVIE weights (Google Drive)](https://drive.google.com/drive/folders/1ht0PVin7sOR1md1FyVqZQcmwj71A2E5d)**
 
 Each checkpoint is about 958 MB. Put the downloaded `.pth` files in `./weights/`; the expected filenames are listed in [weights/README.md](weights/README.md).
 
